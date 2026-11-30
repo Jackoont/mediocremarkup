@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Small Business Websites in St. Johns, FL | Mediocre Markup</title>
+<meta name="description" content="Websites for local businesses in St. Johns, FL, on a month-to-month plan: hosting, your Google profile, small updates and a monthly report. Cancel anytime.">
+<!-- seo:start · managed by the seo skill: edit seo.config.json and rerun apply.mjs, not these lines -->
+<link rel="canonical" href="https://mediocremarkup.com/web-design">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mediocre Markup">
+<meta property="og:title" content="Small Business Websites in St. Johns, FL | Mediocre Markup">
+<meta property="og:description" content="Websites for local businesses in St. Johns, FL, on a month-to-month plan: hosting, your Google profile, small updates and a monthly report. Cancel anytime.">
+<meta property="og:url" content="https://mediocremarkup.com/web-design">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://mediocremarkup.com/assets/brand/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The first screen of mediocremarkup.com: hi, I’m Jack, web designer for local businesses, from St. Johns, Florida, beside a picture of Jack taking a mirror selfie, printed like a photocopy">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/icon.svg?v=2">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/icon-96.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/anton-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/schibsted-grotesk-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/nanum-pen-script-latin.woff2" crossorigin>
+<link rel="stylesheet" href="/page.css">
+<style>
+  /* The services page: what a business gets, how it goes, and the questions owners ask. The home page's stylesheet
+     and look; the capitals for headings, the pen for the small labels, the plain face for everything meant to be read.
+     No script; nothing moves except a button under the pointer. Paths are absolute: it is served at /web-design. */
+  @font-face { font-family: "Schibsted Grotesk"; src: url("/assets/fonts/schibsted-grotesk-latin.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+  .sv { --plain: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; width: min(1180px, 100% - 2 * var(--m)); margin: 0 auto; padding: clamp(104px, 14vh, 156px) 0 0; }
+  .sv p, .sv li { font: 400 clamp(17px, 1.25vw, 19px)/1.6 var(--plain); }
+  .sv a:not(.sv-btn) { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: var(--hue); }
+  .sv a:not(.sv-btn):hover { text-decoration-thickness: 3px; }
+
+  /* the top: what it is, who it is from, who it is for, and him */
+  .sv-top { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: end; }
+  .sv .sv-pre { position: relative; z-index: 1; font: 400 clamp(30px, 2.8vw, 42px)/1.3 var(--pen); color: var(--hue); }      /* (above the headline's empty ascender room, which reaches up under it) */
+  .sv-h { margin: .06em 0 0 -.02em; font-size: clamp(48px, 7vw, 112px); line-height: .94; letter-spacing: .002em; text-wrap: balance; }
+  .sv-h i { font-style: normal; color: var(--hue); }
+  .sv .sv-lead, .sv .sv-who { max-width: 33em; font-size: clamp(19px, 1.55vw, 23px); line-height: 1.5; }
+  .sv .sv-lead { margin-top: clamp(18px, 2.4vw, 30px); }
+  .sv .sv-who { margin-top: .8em; }
+  .sv-who b { margin-right: .2em; font: 400 1.45em/1 var(--pen); color: var(--hue); }
+  .me { position: relative; justify-self: end; width: min(100%, 380px); aspect-ratio: 1 / .86; overflow: hidden; }
+  .me::before { content: ""; position: absolute; inset: 40% 0 0; background: var(--hue); }
+  .me::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--ink); }
+  .me img { position: absolute; left: 50%; top: 0; width: 66%; height: auto; translate: -50% 0; }
+
+  /* each part of the page under a ruled line, its label in the pen */
+  .sv-sec { margin-top: clamp(64px, 10vh, 120px); padding-top: clamp(20px, 3vh, 34px); border-top: 3px solid var(--ink); }
+  .sv-k { font: 400 clamp(34px, 3.4vw, 54px)/1 var(--pen); }
+  .sv .sv-sub { margin-top: .9em; font: 400 clamp(28px, 2.4vw, 38px)/1 var(--pen); color: var(--hue); }
+  .h3 { font: 400 clamp(25px, 2.1vw, 34px)/1.02 var(--caps); text-transform: uppercase; letter-spacing: .006em; }
+
+  /* you receive: four things, every month */
+  .gets3 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(26px, 3vw, 48px); margin-top: clamp(22px, 3vh, 40px); }
+  .gets3 .and { position: static; display: block; height: 1.15em; margin: 0; font: 400 clamp(28px, 2.4vw, 38px)/1 var(--pen); color: var(--hue); rotate: -4deg; transform-origin: 0 100%; }
+  .gets3 p { margin-top: .55em; }
+  .once { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 clamp(30px, 5vw, 90px); margin-top: clamp(30px, 4.4vh, 52px); align-items: start; }
+  .sv .once ul { margin-top: .45em; padding-left: 1.2em; list-style: disc; }
+  .sv .once li + li { margin-top: .35em; }
+  .once li::marker { color: var(--hue); }
+  .sv .beyond { margin-top: 1.1em; }
+
+  /* how it works: four steps in order, the number in the red pen */
+  .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(22px, 3vw, 48px); margin-top: clamp(22px, 3vh, 40px); counter-reset: step; }
+  .steps li { counter-increment: step; }
+  .steps li::before { content: counter(step) "."; display: block; font: 400 clamp(44px, 4vw, 64px)/.9 var(--pen); color: var(--hue); }
+  .steps .h3 { margin-top: .12em; }
+  .steps p { margin-top: .55em; }
+
+  /* the questions, asked in the capitals and answered plainly */
+  .qa { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(30px, 4.4vh, 52px) clamp(30px, 5vw, 90px); margin-top: clamp(22px, 3vh, 40px); }
+  .qa p { max-width: 36em; margin-top: .55em; }
+
+  /* the next step: the trade's question, and the way to answer it */
+  .sv-ask { margin-top: clamp(80px, 13vh, 150px); text-align: center; }
+  .sv .sv-ask .q { font: 400 clamp(60px, 8vw, 124px)/.9 var(--pen); }
+  .sv-btn { display: inline-flex; flex-direction: column; gap: .45em; margin-top: clamp(20px, 3vh, 32px); padding: clamp(16px, 1.6vw, 22px) clamp(20px, 2vw, 30px) clamp(18px, 1.8vw, 24px); border-radius: 2px; background: var(--ink); color: var(--ground); text-align: left; text-decoration: none; transition: background-color .15s ease-out; }
+  .sv-btn:is(:hover, :focus-visible) { background: var(--hue); }
+  .sv-btn:focus-visible { outline-color: var(--ink); }
+  .sv-v { font: 400 clamp(30px, 2.9vw, 46px)/1 var(--pen); }
+  .sv-do { display: flex; align-items: center; justify-content: space-between; gap: 1em; font: 400 clamp(17px, 1.3vw, 21px)/1 var(--caps); letter-spacing: .03em; text-transform: uppercase; }
+  .sv-go { flex: none; width: 1.3em; height: 1.3em; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: translate .25s var(--ease); }
+  .sv-btn:is(:hover, :focus-visible) .sv-go { translate: .3em 0; }
+  .sv .sv-more { margin-top: 1.4em; }
+
+  .sv-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 40px; margin-top: clamp(70px, 12vh, 140px); padding: 14px 0 22px; border-top: 3px solid var(--ink); }
+  .sv .sv-foot p { font-size: clamp(15px, 1.1vw, 17px); color: #566074; }
+  .sv-links { display: flex; flex-wrap: wrap; gap: 0 1.2em; }
+  .sv .sv-links a { display: inline-block; padding: 6px 0; text-decoration: none; }
+  .sv .sv-links a:hover { color: var(--hue); }
+
+  @media (max-width: 1099px) {
+    .gets3, .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 899px) {
+    .sv-top { grid-template-columns: 1fr; }
+    .me { justify-self: start; width: min(72%, 320px); }
+    .qa, .once { grid-template-columns: 1fr; }
+    .sv-h { font-size: min(13.6vw, 92px); }
+  }
+  @media (max-width: 560px) {
+    .gets3, .steps { grid-template-columns: 1fr; }
+    .gets3 .and { height: auto; margin-bottom: .1em; }
+    .sv-ask { text-align: left; }
+    .sv-btn { display: flex; }
+    .sv-v { font-size: min(36px, 8.2vw); }
+    .sv-foot { flex-direction: column; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .sv-btn, .sv-go { transition: none; }
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://mediocremarkup.com/web-design#faq",
+  "url": "https://mediocremarkup.com/web-design",
+  "about": {
+    "@id": "https://mediocremarkup.com/#business"
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does a website cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your website comes with the Essentials care plan: one monthly price, shown on your payment link before you pay. There’s no setup fee, no cancellation fee and no hidden fees, and the price you sign up at stays the same for as long as your subscription stays active. Anything beyond the plan, like new pages, a store or ads, I quote before I start."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the care plan include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every month: website hosting, security (Cloudflare), backups and downtime alerts; 2 to 4 posts on your Google Business Profile; up to 3 small website updates (text, photos, hours, prices), usually done within 2 business days; and a report showing how people found and contacted you, and what I did. Unused updates don’t roll over. Set up once: your Google Business Profile completed and optimized, your name, address and phone number matching on the main listings, a review kit and two add-ons we pick together. After 12 months in a row, you can ask for a free visual refresh of your site’s design."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does setup take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It starts with one 20 to 30 minute session, so I can get access to your accounts. Your Google profile, listings, review kit and two add-ons are done within 14 days after I have your access and info. After that, small updates are usually done within 2 business days, and messages get a reply within one business day."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does cancelling work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There’s no minimum term and no cancellation fee: email me to cancel, anytime. Cancel before your next billing date and you won’t be charged again. A month that’s already paid isn’t refunded, and your service runs to the end of it. I’ll help move your domain and listings to you or your next provider, remove myself from your accounts and delete the logins you gave me. The website is rented, not sold, so it comes down at the end of the paid month. The details are in section 3 of my terms of service."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who owns the website and the domain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You own your domain name, your accounts and listings, your logo, photos, text and customer information. I never become the owner of your accounts: you add me as a manager with limited access, and you can remove me at any time. The website itself is rented, not sold: you use it while your plan is active, and its files and code stay mine."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do you do for my Google profile and listings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "I complete and optimize your Google Business Profile, then post on it 2 to 4 times a month. I make your name, address and phone number match on the main listings: Google, Bing, Apple Maps, Yelp and Facebook. You also get a review kit: a short review link and a QR sign for your shop. I never change your name, address, phone, hours or prices without asking you first, and I never buy fake reviews."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you promise I’ll show up first on Google?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. I promise the work, not rankings or a number of customers. Google, Apple, Yelp and AI tools like ChatGPT decide their own results, and they change often."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we have to meet in person?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. I work entirely online, from St. Johns, Florida, so it doesn’t matter where in St. Johns County or North Florida your business is."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who does the work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "I do. Mediocre Markup is one person: I design, build and look after every site myself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my site a template?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. I build yours from scratch, made around what you do, not a template with your name on it."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="bar">
+  <a class="brand" href="/" aria-label="Mediocre Markup, home"><svg class="mark" viewBox="-1 -2 1151 757" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M 824.7 1.9 C 817.2 4.8, 811.3 8.7, 807.5 13.2 C 804.4 17.0, 789.5 35.8, 761.6 71 C 756.6 77.3, 749.6 86.3, 746.0 91 C 742.4 95.6, 733.4 107.1, 726.0 116.5 C 718.5 125.9, 707.5 140.0, 701.5 147.9 C 691.1 161.3, 648.0 216.7, 605.9 270.6 C 595.6 283.7, 584.2 298.6, 580.4 303.7 C 573.3 313.1, 569.8 315.3, 568.2 311.2 C 567.9 310.2, 556.0 294.6, 541.9 276.5 C 527.8 258.3, 513.6 240.0, 510.3 235.8 C 507.1 231.6, 498.2 220.1, 490.5 210.3 C 482.8 200.6, 475.6 191.4, 474.5 189.9 C 473.4 188.4, 469.5 183.4, 465.9 178.8 C 454.8 164.6, 421.2 121.5, 404.5 100 C 395.7 88.7, 382.0 71.4, 373.9 61.5 C 365.9 51.6, 354.8 37.4, 349.3 29.9 C 338.2 15.0, 335.0 11.8, 327.1 8.2 C 322.6 6.1, 320.7 5.8, 315.1 6.2 C 303.5 7.0, 301.1 9.0, 273.5 40 C 265.9 48.5, 256.5 59.1, 252.5 63.5 C 245.8 70.9, 222.0 97.8, 210.5 111.0 C 207.7 114.1, 199.8 123.1, 193 131.0 C 186.1 138.8, 173.0 153.6, 164 163.8 C 140.2 190.4, 137.8 193.1, 123.5 209.5 C 116.3 217.6, 106.4 228.8, 101.5 234.4 C 87.0 250.5, 61.0 280.1, 35.4 309.6 C 6.2 343.2, 0.0 356.3, 1.3 381 C 2.4 403.1, 8.1 415.4, 25.9 434.3 C 29.6 438.2, 50.7 460.8, 72.9 484.5 C 95.1 508.1, 115.6 529.9, 118.4 533.0 C 150.6 568.1, 164.5 582.1, 169.8 584.7 C 186.7 593.0, 205.3 582.2, 206.6 563.5 C 207.3 554.3, 204.1 548.7, 189.9 534.2 C 183.6 527.7, 166.9 510.1, 152.8 495 C 138.7 479.8, 111.8 451.0, 93.1 431 C 54.7 389.9, 53.5 388.2, 53.5 376.5 C 53.5 371.2, 54.0 368.3, 55.7 365 C 57 362.5, 69.0 348.1, 82.5 333 C 96.0 317.8, 112.8 299.0, 119.8 291.0 C 126.7 283.1, 152.4 254.1, 176.9 226.5 C 201.3 199.0, 229.2 167.5, 238.8 156.5 C 256.8 135.9, 263.7 128.1, 282.0 107.4 C 287.8 100.8, 297.1 90.0, 302.7 83.3 C 308.4 76.6, 313.4 70.8, 313.9 70.5 C 315.7 69.4, 317.5 71.2, 326.0 82.5 C 343.9 106.1, 354.1 119.4, 372.5 142.5 C 383.0 155.7, 394.4 170.3, 398.0 175 C 401.5 179.6, 408.0 188.0, 412.4 193.6 C 424.4 208.7, 445.5 235.5, 458.6 252.5 C 465.0 260.7, 474.4 272.6, 479.3 279 C 484.3 285.3, 489.9 292.5, 491.9 295.1 C 511.7 320.8, 545.6 363.2, 548.6 366.1 C 560.9 378.0, 581.5 378.7, 594.6 367.6 C 596.3 366.1, 603.6 357.2, 610.8 347.7 C 631.6 320.3, 635.3 315.6, 650.9 296 C 663.0 280.6, 681.6 256.7, 690.4 245.1 C 691.5 243.6, 699.3 233.7, 707.8 223 C 716.2 212.2, 725.0 201.0, 727.3 198.1 C 735.5 187.5, 742.7 178.2, 755.6 162 C 777 135.0, 797.1 109.0, 803.8 99.7 C 807.3 94.9, 810.7 91.0, 811.3 91.0 C 812.2 91.0, 812.5 110.3, 812.5 164.2 L 812.5 237.5 806.4 244.5 C 803.1 248.3, 793.2 260.7, 784.5 272 C 764.9 297.1, 746.6 320.4, 740.1 328.5 C 737.5 331.8, 727.1 345.0, 717.0 358 C 707.0 370.9, 697.3 383.3, 695.6 385.5 C 693.8 387.7, 686.1 397.6, 678.5 407.5 C 643.3 453.1, 638.8 458.9, 618.4 484.5 C 593.1 516.3, 590.4 518.3, 572 518.4 C 559.6 518.4, 552.6 515.9, 545.1 508.6 C 541.5 505.2, 523.6 482.8, 502.8 455.8 C 497.7 449.1, 473.6 418.3, 452.3 391.3 C 444.0 380.8, 432.7 366.3, 427.2 359.3 C 421.8 352.2, 405.9 331.8, 392.0 314 C 378.0 296.1, 361.7 275.1, 355.8 267.3 C 342.8 250.4, 338.1 245.9, 330.6 243.1 C 314.1 236.9, 296.6 243.3, 289 258.4 L 285.5 265.2 285.1 410.3 C 284.9 513.6, 285.1 556.9, 285.9 560.6 C 287.5 567.6, 292.0 574.4, 297.6 578.0 C 301.9 580.7, 303.1 581, 310.7 581 C 323.1 581, 330.1 576.4, 335.3 565.0 C 337.4 560.5, 337.5 560.1, 337.7 445.5 C 337.8 377.9, 338.2 330.3, 338.8 329.7 C 339.3 329.2, 340.5 329.9, 341.8 331.6 C 343.0 333.2, 348.6 340.6, 354.2 348.1 C 359.9 355.6, 371.4 370.6, 380 381.5 C 388.5 392.4, 397.5 403.8, 400 407.0 C 402.4 410.2, 409.7 419.4, 416.1 427.6 C 458.7 481.9, 475.5 503.4, 486.7 518 C 503.8 540.2, 517.9 554.2, 528.5 559.6 C 543.7 567.5, 550.6 569.2, 567.5 569.7 C 586.2 570.2, 596.7 568.2, 610.6 561.5 C 627.6 553.2, 632.9 547.8, 666.6 505.3 C 690.7 474.8, 696.2 467.9, 705.7 455.2 C 711.0 448.2, 722.4 433.5, 731.2 422.5 C 755.1 392.4, 755.0 392.5, 767.1 377 C 773.3 369.0, 784.9 354.1, 792.8 344 C 800.8 333.8, 808.0 324.2, 808.9 322.7 C 809.7 321.2, 810.9 320.0, 811.5 320.0 C 812.1 320.0, 812.5 388.9, 812.6 524.7 C 812.6 717.5, 812.8 729.7, 814.4 733.5 C 821.4 749.4, 837.9 756.7, 853.7 750.8 C 858.3 749.1, 861.2 746.9, 868.0 740.1 C 876.1 732.0, 910.2 693.4, 937.8 661 C 952.2 644.2, 968.2 625.7, 983.6 608.0 C 989.6 601.2, 1000.8 588.3, 1008.5 579.4 C 1022.7 563.0, 1030.9 553.7, 1080.5 498.1 C 1132.6 439.5, 1130.8 441.6, 1136.9 431.0 C 1147.2 413.3, 1150.4 394.1, 1146.1 376.9 C 1141.8 360.0, 1135.3 350.2, 1109.8 322.8 C 1084.7 295.7, 1042.3 250.3, 1024.5 231.4 C 1006.3 212.2, 972.6 175.9, 966.2 168.8 C 953.8 155.1, 936.9 153.5, 925.7 165.0 C 922.3 168.6, 920.6 171.4, 919.4 175.6 C 915.9 187.6, 919.2 194.8, 937.0 213.4 C 943.8 220.6, 955.3 232.8, 962.5 240.5 C 982.0 261.4, 1038.3 321.3, 1063.9 348.3 C 1076.3 361.4, 1087.7 373.9, 1089.2 376.0 C 1097.8 388.0, 1096.7 402.6, 1086.2 415.1 C 1080.5 421.8, 1062.8 441.9, 1022 487.9 C 958.7 559.2, 937.4 583.5, 925.3 597.9 C 921.4 602.6, 914.2 611.0, 909.3 616.5 C 904.5 622.1, 892.9 635.2, 883.6 645.8 C 874.4 656.3, 866.1 665, 865.3 665 C 864.0 665, 863.9 625.3, 864.0 345.2 C 864.2 -3.3, 864.6 22.8, 858.6 12.6 C 852.7 2.5, 836.6 -2.5, 824.7 1.9"/></svg><span class="brand-name">Mediocre Markup</span></a>
+  <a class="mail" href="mailto:hello@mediocremarkup.com?subject=Free%20look%20at%20my%20site&amp;body=Hi%20Jack%2C%0A%0AMy%20business%3A%20%0AMy%20website%20(if%20I%20have%20one)%3A%20%0A"><svg class="mail-ic" viewBox="0 0 24 18" aria-hidden="true" focusable="false"><rect x="1.5" y="1.5" width="21" height="15" rx="1.6"/><path d="M2.4 3 12 10.4 21.6 3"/></svg><span>email me</span></a>
+</header>
+
+<main class="sv">
+  <div class="sv-top">
+    <div>
+      <p class="sv-pre">what i do, plainly:</p>
+      <h1 class="sv-h caps">Web design in St.&nbsp;Johns, FL<i>.</i></h1>
+      <p class="sv-lead">I’m Jack. I design, build and look after websites for small local businesses, from St.&nbsp;Johns, Florida. I work online with businesses across St.&nbsp;Johns County and nearby: St.&nbsp;Johns, Fruit Cove, St.&nbsp;Augustine, Mandarin and the rest of North Florida.</p>
+      <p class="sv-who"><b>who i help:</b> small local businesses, like barbers and salons, trades, restaurants and shops.</p>
+    </div>
+    <figure class="me"><img src="/assets/hero/print/jack-print.webp" width="728" height="1302" decoding="async" alt="Jack, the web designer behind Mediocre Markup, taking a mirror selfie, printed like a black-and-white photocopy, his backpack’s straps in red"></figure>
+  </div>
+
+  <section class="sv-sec" aria-labelledby="sv-gets">
+    <h2 class="sv-k" id="sv-gets">you receive:</h2>
+    <ul class="gets3">
+      <li><span class="and" aria-hidden="true"></span><h3 class="h3">A site built to get calls.</h3><p>Your number at the top. Fast on a phone. Made around what you do, not a template with your name on it.</p></li>
+      <li><span class="and" aria-hidden="true">and,</span><h3 class="h3">Hosting and care.</h3><p>Hosting, security (Cloudflare), backups and downtime alerts. Up to 3 small updates a month (text, photos, hours, prices), usually done within 2 business days.</p></li>
+      <li><span class="and" aria-hidden="true">plus,</span><h3 class="h3">Your Google profile.</h3><p>Your Google Business Profile completed and optimized, then 2 to 4 posts on it every month. Your name, address and phone number matching on Google, Bing, Apple Maps, Yelp and Facebook.</p></li>
+      <li><span class="and" aria-hidden="true">and!</span><h3 class="h3">A monthly report.</h3><p>How people found and contacted you, and what I did.</p></li>
+    </ul>
+    <div class="once">
+      <div>
+        <p class="sv-sub">set up once:</p>
+        <ul>
+          <li>A review kit: a short review link and a QR sign for your shop.</li>
+          <li>Two add-ons we pick together, for example a booking button, automatic review requests, lead alerts, email signup or an FAQ page.</li>
+        </ul>
+      </div>
+      <div>
+        <p class="sv-sub">every year you stay:</p>
+        <ul>
+          <li>After 12 months in a row, a free visual refresh of your site’s design at your request (existing pages only).</li>
+        </ul>
+        <p class="beyond">Anything beyond this, like new pages, a store, ads or extra updates, I quote before I start.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sv-sec" aria-labelledby="sv-how">
+    <h2 class="sv-k" id="sv-how">how it works:</h2>
+    <ol class="steps">
+      <li><h3 class="h3">You email me.</h3><p>Tell me about your business, and send your website if you have one.</p></li>
+      <li><h3 class="h3">You sign up.</h3><p>You accept the terms and pay the monthly price shown on your payment link, through Stripe. No setup fee.</p></li>
+      <li><h3 class="h3">I build and set up.</h3><p>I design and build your site myself. After a 20 to 30 minute session to get access to your accounts, your Google profile, listings, review kit and two add-ons are done within 14 days.</p></li>
+      <li><h3 class="h3">I look after it.</h3><p>Hosting, updates, Google posts and a monthly report, every month you stay. Cancel anytime.</p></li>
+    </ol>
+  </section>
+
+  <section class="sv-sec" aria-labelledby="faq">
+    <h2 class="sv-k" id="faq">questions owners ask:</h2>
+    <div class="qa">
+      <div class="q" id="what-does-a-website-cost"><h3 class="h3">What does a website cost?</h3><p>Your website comes with the Essentials care plan: one monthly price, shown on your payment link before you pay. There’s no setup fee, no cancellation fee and no hidden fees, and the price you sign up at stays the same for as long as your subscription stays active. Anything beyond the plan, like new pages, a store or ads, I quote before I start.</p></div>
+      <div class="q" id="what-does-the-care-plan-include"><h3 class="h3">What does the care plan include?</h3><p>Every month: website hosting, security (Cloudflare), backups and downtime alerts; 2 to 4 posts on your Google Business Profile; up to 3 small website updates (text, photos, hours, prices), usually done within 2 business days; and a report showing how people found and contacted you, and what I did. Unused updates don’t roll over. Set up once: your Google Business Profile completed and optimized, your name, address and phone number matching on the main listings, a review kit and two add-ons we pick together. After 12 months in a row, you can ask for a free visual refresh of your site’s design.</p></div>
+      <div class="q" id="how-long-does-setup-take"><h3 class="h3">How long does setup take?</h3><p>It starts with one 20 to 30 minute session, so I can get access to your accounts. Your Google profile, listings, review kit and two add-ons are done within 14 days after I have your access and info. After that, small updates are usually done within 2 business days, and messages get a reply within one business day.</p></div>
+      <div class="q" id="how-does-cancelling-work"><h3 class="h3">How does cancelling work?</h3><p>There’s no minimum term and no cancellation fee: email me to cancel, anytime. Cancel before your next billing date and you won’t be charged again. A month that’s already paid isn’t refunded, and your service runs to the end of it. I’ll help move your domain and listings to you or your next provider, remove myself from your accounts and delete the logins you gave me. The website is rented, not sold, so it comes down at the end of the paid month. The details are in section 3 of <a href="/terms">my terms of service</a>.</p></div>
+      <div class="q" id="who-owns-the-website-and-the-domain"><h3 class="h3">Who owns the website and the domain?</h3><p>You own your domain name, your accounts and listings, your logo, photos, text and customer information. I never become the owner of your accounts: you add me as a manager with limited access, and you can remove me at any time. The website itself is rented, not sold: you use it while your plan is active, and its files and code stay mine.</p></div>
+      <div class="q" id="what-do-you-do-for-my-google-profile-and-listings"><h3 class="h3">What do you do for my Google profile and listings?</h3><p>I complete and optimize your Google Business Profile, then post on it 2 to 4 times a month. I make your name, address and phone number match on the main listings: Google, Bing, Apple Maps, Yelp and Facebook. You also get a review kit: a short review link and a QR sign for your shop. I never change your name, address, phone, hours or prices without asking you first, and I never buy fake reviews.</p></div>
+      <div class="q" id="can-you-promise-ill-show-up-first-on-google"><h3 class="h3">Can you promise I’ll show up first on Google?</h3><p>No. I promise the work, not rankings or a number of customers. Google, Apple, Yelp and AI tools like ChatGPT decide their own results, and they change often.</p></div>
+      <div class="q" id="do-we-have-to-meet-in-person"><h3 class="h3">Do we have to meet in person?</h3><p>No. I work entirely online, from St.&nbsp;Johns, Florida, so it doesn’t matter where in St.&nbsp;Johns County or North Florida your business is.</p></div>
+      <div class="q" id="who-does-the-work"><h3 class="h3">Who does the work?</h3><p>I do. Mediocre Markup is one person: I design, build and look after every site myself.</p></div>
+      <div class="q" id="is-my-site-a-template"><h3 class="h3">Is my site a template?</h3><p>No. I build yours from scratch, made around what you do, not a template with your name on it.</p></div>
+    </div>
+  </section>
+
+  <section class="sv-ask" aria-label="Get in touch">
+    <p class="q">..... deal?</p>
+    <a class="sv-btn" href="mailto:hello@mediocremarkup.com?subject=Free%20look%20at%20my%20site&amp;body=Hi%20Jack%2C%0A%0AMy%20business%3A%20%0AMy%20website%20(if%20I%20have%20one)%3A%20%0A"><span class="sv-v">hello@mediocremarkup.com</span> <span class="sv-do">Email me <svg class="sv-go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></a>
+    <p class="sv-more">Already a client? <a href="/support">Get help on the support page</a>.</p>
+  </section>
+
+  <footer class="sv-foot">
+    <p>Mediocre Markup · St.&nbsp;Johns, Florida · Working online across North Florida · © 2026</p>
+    <p class="sv-links"><a href="/">Home</a> <a href="/support">Support</a> <a href="/terms">Terms</a> <a href="/privacy">Privacy</a></p>
+  </footer>
+</main>
+
+</body>
+</html>
