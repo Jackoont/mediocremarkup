@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<style>@view-transition { navigation: auto; } @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }</style>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy | Mediocre Markup</title>
 <meta name="robots" content="noindex">
@@ -20,21 +21,26 @@
 <meta property="og:image:alt" content="The first screen of mediocremarkup.com: hi, I’m Jack, web designer for local businesses, from St. Johns, Florida, beside a picture of Jack taking a mirror selfie, printed like a photocopy">
 <meta name="twitter:card" content="summary_large_image">
 <!-- seo:end -->
+
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/svg+xml" href="/assets/brand/icon.svg?v=2">
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/icon-96.png?v=2">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
-<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/anton-latin.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/schibsted-grotesk-latin.woff2" crossorigin>
-<link rel="stylesheet" href="/page.css">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/mediocre-marker.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/zilla-slab-500-latin.woff2" crossorigin>
+<link rel="stylesheet" href="/page.css?v=5ce660c31a">
+<script src="/site.js?v=054a56773f" defer></script>
+<!-- The site's other pages are got ready while a pointer rests on a link to one (or a finger presses it), so they open at once. Browsers that do not know this ignore it. -->
+<script type="speculationrules">{"prerender":[{"where":{"href_matches":["/","/web-design","/support","/terms","/privacy"]},"eagerness":"moderate"}]}</script>
 <style>
   /* A legal page, kept low-profile: linked only from the home page's small print, noindex, not in the sitemap.
      The home page's stylesheet (its colours, the capitals, the bar), the title in the capitals, the words in the
-     site's plain face for information (Schibsted Grotesk), a reading width. No script. terms.html is the same. */
-  @font-face { font-family: "Schibsted Grotesk"; src: url("/assets/fonts/schibsted-grotesk-latin.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
-  .lg { max-width: calc(40rem + 2 * var(--m)); margin: 0 auto; padding: clamp(104px, 15vh, 156px) var(--m) clamp(72px, 12vh, 140px); font: 400 clamp(17px, 1.2vw, 18px)/1.65 "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; }
+     site's text face (Zilla Slab, as on the home page and the pricing page since December 26, 2026), a reading width. No script of its own (only site.js, the wheel's glide every page has). terms.html is the same. */
+  @font-face { font-family: "Zilla Slab"; font-weight: 300 599; src: url("/assets/fonts/zilla-slab-500-latin.woff2") format("woff2"); font-display: swap; }
+  @font-face { font-family: "Zilla Slab"; font-weight: 600 900; src: url("/assets/fonts/zilla-slab-700-latin.woff2") format("woff2"); font-display: swap; }
+  .lg { max-width: calc(40rem + 2 * var(--m)); margin: 0 auto; padding: clamp(104px, 15vh, 156px) var(--m) clamp(72px, 12vh, 140px); font: 400 clamp(18px, 1.3vw, 19px)/1.6 "Zilla Slab", Rockwell, Georgia, serif; }
   .lg h1 { font-size: clamp(46px, 6.4vw, 88px); }
   .lg-date { margin-top: 1.1em; color: #566074; }
   .lg-sub { margin-top: 1.4em; font-size: 1.25em; font-weight: 700; line-height: 1.3; }

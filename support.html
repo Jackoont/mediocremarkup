@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<style>@view-transition { navigation: auto; } @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }</style>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support | Mediocre Markup</title>
 <meta name="robots" content="noindex">
@@ -20,19 +21,23 @@
 <meta property="og:image:alt" content="The first screen of mediocremarkup.com: hi, I’m Jack, web designer for local businesses, from St. Johns, Florida, beside a picture of Jack taking a mirror selfie, printed like a photocopy">
 <meta name="twitter:card" content="summary_large_image">
 <!-- seo:end -->
+
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/svg+xml" href="/assets/brand/icon.svg?v=2">
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/icon-96.png?v=2">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
-<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/anton-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/mediocre-marker.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/nanum-pen-script-latin.woff2" crossorigin>
-<link rel="stylesheet" href="/page.css">
+<link rel="stylesheet" href="/page.css?v=5ce660c31a">
+<script src="/site.js?v=054a56773f" defer></script>
+<!-- The site's other pages are got ready while a pointer rests on a link to one (or a finger presses it), so they open at once. Browsers that do not know this ignore it. -->
+<script type="speculationrules">{"prerender":[{"where":{"href_matches":["/","/web-design","/support","/terms","/privacy"]},"eagerness":"moderate"}]}</script>
 <style>
   /* Support (Jack, November 29, 2026: "a short, friendly page where a client can get help fast. It should feel like
      the rest of the site, calm and handmade, not a corporate help center"; his words only, nothing added). Linked
-     from the home page's small print, noindex, not in the sitemap, like the terms and privacy pages. No script, no
+     from the home page's small print, noindex, not in the sitemap, like the terms and privacy pages. No script of its own (only site.js, the wheel's glide every page has), no
      form, no tracking.
      Second go, his note on the first: "the supoprt has the rightinfo but the underlines, the lack of composition, the
      slanted header? nah". So: the question straight, in the capitals, across the whole top; under it two columns on
