@@ -120,6 +120,12 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-HD0FMLHVN6');
+  document.addEventListener('click', function (event) {
+    const link = event.target.closest('a[href^="mailto:"]');
+    if (link && /^hire me\b/i.test((link.getAttribute('aria-label') || link.textContent).trim())) {
+      gtag('event', 'hire_me_click');
+    }
+  });
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://mediocremarkup.com/#website","url":"https://mediocremarkup.com/","name":"Mediocre Markup","alternateName":"MediocreMarkup","inLanguage":"en-US","publisher":{"@id":"https://mediocremarkup.com/#business"}}</script>
 </head>

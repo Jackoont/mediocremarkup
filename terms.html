@@ -44,6 +44,12 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-HD0FMLHVN6');
+  document.addEventListener('click', function (event) {
+    const link = event.target.closest('a[href^="mailto:"]');
+    if (link && /^hire me\b/i.test((link.getAttribute('aria-label') || link.textContent).trim())) {
+      gtag('event', 'hire_me_click');
+    }
+  });
 </script>
 <script src="/page-b9fe2c42d7.js" defer></script>
 <!-- /phone:head -->
