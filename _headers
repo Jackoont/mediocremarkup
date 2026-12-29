@@ -1,0 +1,5 @@
+# Read by Cloudflare when the site goes live (tools/publish.mjs sends this file along).
+# The cutout picture of Jack on the home page stays on the page, but not in Google Images (Jack, December 29, 2026).
+# Only this one file. Do not block it in robots.txt as well: Google has to be able to fetch it to see this.
+/assets/hero/print/jack-smile.webp
+  X-Robots-Tag: noindex
