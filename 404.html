@@ -19,8 +19,8 @@
 <!-- Two looks: a computer has page.css and the styles written below; a phone has the home page's (pro.css) and small.css. -->
 <link rel="stylesheet" href="/page-5ce660c31a.css" media="not screen and (max-width: 960px)">
 <!-- phone:head -->
-<link rel="stylesheet" href="/pro-096b99dcd6.css" media="screen and (max-width: 960px)">
-<link rel="stylesheet" href="/small-6e3741dc75.css" media="screen and (max-width: 960px)">
+<link rel="stylesheet" href="/pro-1438c72d15.css" media="screen and (max-width: 960px)">
+<link rel="stylesheet" href="/small-a4f3bf2b74.css" media="screen and (max-width: 960px)">
 <style>@media not screen and (max-width: 960px) { [data-phone], .nomail { display: none !important; } } @media screen and (max-width: 960px) { [data-pc] { display: none !important; } }</style>
 <script>(function(){var e=document.documentElement;e.classList.add("js");try{var t=(location.search.match(/[?&]face=(barlow|franklin|zilla)\b/)||[])[1];t?sessionStorage.setItem("mm-face",t):t=sessionStorage.getItem("mm-face"),t&&t!=="zilla"&&e.classList.add("face-"+t)}catch{}var r=matchMedia("(prefers-reduced-motion: reduce)").matches;e.classList.add(r?"calm":"motion"),r||e.classList.add("rv"),setTimeout(function(){window.mmUp||e.classList.remove("rv","js")},2500),addEventListener("error",function(a){var s=a.target&&(a.target.src||a.target.href);if(!(!s||!/^(SCRIPT|LINK)$/.test(a.target.tagName)||s.indexOf(location.origin)!==0)){try{if(sessionStorage.getItem("mm-again"))return;sessionStorage.setItem("mm-again","1")}catch{return}setTimeout(function(){location.reload()},1500)}},!0)})();</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HD0FMLHVN6"></script>
@@ -30,13 +30,14 @@
   gtag('js', new Date());
   gtag('config', 'G-HD0FMLHVN6');
   document.addEventListener('click', function (event) {
-    const link = event.target.closest('a[href^="mailto:"]');
-    if (link && /^hire me\b/i.test((link.getAttribute('aria-label') || link.textContent).trim())) {
-      gtag('event', 'hire_me_click');
-    }
+    const link = event.target.closest('a[href]');
+    if (!link) return;
+    const hire = /^mailto:/.test(link.getAttribute('href')) && /^hire me\b/i.test((link.getAttribute('aria-label') || link.textContent).trim());
+    const name = link.dataset.event || (hire ? 'hire_me_click' : '');
+    if (name) gtag('event', name);
   });
 </script>
-<script src="/page-b9fe2c42d7.js" defer></script>
+<script src="/page-e8ddfc8e2d.js" defer></script>
 <!-- /phone:head -->
 <script src="/site-054a56773f.js" defer></script>
 <!-- The site's other pages are got ready while a pointer rests on a link to one (or a finger presses it), so they open at once. Browsers that do not know this ignore it. -->
@@ -95,7 +96,7 @@
 
 <!-- phone:end -->
 <footer class="foot-small" data-phone><div class="foot-end"><nav class="foot-links" aria-label="More pages"><a class="key line nav" href="/web-design"><span class="k-in"><span class="k-w"><span>Services &amp; pricing</span></span></span></a><a class="key line nav" href="/support"><span class="k-in"><span class="k-w"><span>Support</span></span></span></a><a class="key line nav" href="/terms"><span class="k-in"><span class="k-w"><span>Terms</span></span></span></a><a class="key line nav" href="/privacy"><span class="k-in"><span class="k-w"><span>Privacy</span></span></span></a></nav><p class="foot-row">St.&nbsp;Johns, Florida. © 2026 Mediocre Markup</p></div></footer>
-<dialog class="menu" id="menu" aria-label="Menu" data-phone><div class="menu-in"><p class="menu-top"><a class="menu-mark" href="/" aria-label="Mediocre Markup: home"><svg aria-hidden="true" focusable="false" viewBox="0 -0.5 1150 754"></svg></a><button class="key line nav" type="button" data-shut><span class="k-in"><span class="k-w"><span>Close</span></span></span></button></p><nav class="menu-links" aria-label="This site"><a href="/#kc"><span>Work</span></a><a href="/#offer" aria-label="What’s the deal?"><span>What’s the deal<b class="qq" aria-hidden="true">??</b></span></a><a href="/web-design"><span>Services <i class="amp">&amp;</i> pricing</span></a></nav><div class="menu-end"><a class="key" href="mailto:hello@mediocremarkup.com?subject=Start%20mine&amp;body=Hey%20Jack%2C%20start%20mine.%0A%0AMy%20business%3A%20%0AMy%20website%20(if%20I%20have%20one)%3A%20%0A" aria-label="Start mine: email Jack"><span class="k-in"><span class="k-w"><span data-t="Start mine">Start mine</span></span><i class="k-c" aria-hidden="true"></i></span></a><p class="menu-more"><a class="key line nav" href="/support"><span class="k-in"><span class="k-w"><span>Support</span></span></span></a><a class="key line nav" href="/terms"><span class="k-in"><span class="k-w"><span>Terms</span></span></span></a><a class="key line nav" href="/privacy"><span class="k-in"><span class="k-w"><span>Privacy</span></span></span></a></p></div></div></dialog>
+<dialog class="menu" id="menu" aria-label="Menu" data-phone><div class="menu-in"><p class="menu-top"><a class="menu-mark" href="/" aria-label="Mediocre Markup: home"><svg aria-hidden="true" focusable="false" viewBox="0 -0.5 1150 754"></svg></a><button class="key line nav" type="button" data-shut><span class="k-in"><span class="k-w"><span>Close</span></span></span></button></p><nav class="menu-links" aria-label="This site"><a href="/#kc"><span>Work</span></a><a href="/#offer" aria-label="What’s the deal?"><span>What’s the deal<b class="qq" aria-hidden="true">??</b></span></a><a href="/web-design"><span>Services <i class="amp">&amp;</i> pricing</span></a></nav><div class="menu-end"><a class="key" href="mailto:hello@mediocremarkup.com?subject=Start%20mine&amp;body=Hey%20Jack%2C%20start%20mine.%0A%0AMy%20business%3A%20%0AMy%20website%20(if%20I%20have%20one)%3A%20%0A" aria-label="Start mine: email Jack" data-event="hire_me_click"><span class="k-in"><span class="k-w"><span data-t="Start mine">Start mine</span></span><i class="k-c" aria-hidden="true"></i></span></a><p class="menu-more"><a class="key line nav" href="/support"><span class="k-in"><span class="k-w"><span>Support</span></span></span></a><a class="key line nav" href="/terms"><span class="k-in"><span class="k-w"><span>Terms</span></span></span></a><a class="key line nav" href="/privacy"><span class="k-in"><span class="k-w"><span>Privacy</span></span></span></a></p></div></div></dialog>
 <div class="nomail" hidden><p class="nm-say" role="status">No email app opened? Write to <b>hello@mediocremarkup.com</b></p><button class="nm-copy" type="button">Copy the address</button><button class="nm-x" type="button" aria-label="Close">×</button></div>
 <!-- /phone:end -->
 </body>

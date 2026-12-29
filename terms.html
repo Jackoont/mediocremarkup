@@ -21,8 +21,6 @@
 <meta property="og:image:alt" content="The first screen of mediocremarkup.com: hi, I’m Jack, web designer for local businesses, from St. Johns, Florida, beside a picture of Jack taking a mirror selfie, printed like a photocopy">
 <meta name="twitter:card" content="summary_large_image">
 <!-- seo:end -->
-
-
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/svg+xml" href="/assets/brand/icon.svg?v=2">
@@ -34,8 +32,8 @@
 <!-- Two looks: a computer has page.css and the styles written below; a phone has the home page's (pro.css) and small.css. -->
 <link rel="stylesheet" href="/page-5ce660c31a.css" media="not screen and (max-width: 960px)">
 <!-- phone:head -->
-<link rel="stylesheet" href="/pro-096b99dcd6.css" media="screen and (max-width: 960px)">
-<link rel="stylesheet" href="/small-6e3741dc75.css" media="screen and (max-width: 960px)">
+<link rel="stylesheet" href="/pro-1438c72d15.css" media="screen and (max-width: 960px)">
+<link rel="stylesheet" href="/small-a4f3bf2b74.css" media="screen and (max-width: 960px)">
 <style>@media not screen and (max-width: 960px) { [data-phone], .nomail { display: none !important; } } @media screen and (max-width: 960px) { [data-pc] { display: none !important; } }</style>
 <script>(function(){var e=document.documentElement;e.classList.add("js");try{var t=(location.search.match(/[?&]face=(barlow|franklin|zilla)\b/)||[])[1];t?sessionStorage.setItem("mm-face",t):t=sessionStorage.getItem("mm-face"),t&&t!=="zilla"&&e.classList.add("face-"+t)}catch{}var r=matchMedia("(prefers-reduced-motion: reduce)").matches;e.classList.add(r?"calm":"motion"),r||e.classList.add("rv"),setTimeout(function(){window.mmUp||e.classList.remove("rv","js")},2500),addEventListener("error",function(a){var s=a.target&&(a.target.src||a.target.href);if(!(!s||!/^(SCRIPT|LINK)$/.test(a.target.tagName)||s.indexOf(location.origin)!==0)){try{if(sessionStorage.getItem("mm-again"))return;sessionStorage.setItem("mm-again","1")}catch{return}setTimeout(function(){location.reload()},1500)}},!0)})();</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HD0FMLHVN6"></script>
@@ -45,19 +43,20 @@
   gtag('js', new Date());
   gtag('config', 'G-HD0FMLHVN6');
   document.addEventListener('click', function (event) {
-    const link = event.target.closest('a[href^="mailto:"]');
-    if (link && /^hire me\b/i.test((link.getAttribute('aria-label') || link.textContent).trim())) {
-      gtag('event', 'hire_me_click');
-    }
+    const link = event.target.closest('a[href]');
+    if (!link) return;
+    const hire = /^mailto:/.test(link.getAttribute('href')) && /^hire me\b/i.test((link.getAttribute('aria-label') || link.textContent).trim());
+    const name = link.dataset.event || (hire ? 'hire_me_click' : '');
+    if (name) gtag('event', name);
   });
 </script>
-<script src="/page-b9fe2c42d7.js" defer></script>
+<script src="/page-e8ddfc8e2d.js" defer></script>
 <!-- /phone:head -->
 <script src="/site-054a56773f.js" defer></script>
 <!-- The site's other pages are got ready while a pointer rests on a link to one (or a finger presses it), so they open at once. Browsers that do not know this ignore it. -->
 <script type="speculationrules">{"prerender":[{"where":{"href_matches":["/","/web-design","/support","/terms","/privacy"]},"eagerness":"moderate"}]}</script>
 <style media="not screen and (max-width: 960px)">
-  /* A legal page, kept low-profile: linked only from the home page's small print, noindex, not in the sitemap.
+  /* A legal page: noindex, not in the sitemap.
      The home page's stylesheet (its colours, the capitals, the bar), the title in the capitals, the words in the
      site's text face (Zilla Slab, as on the home page and the pricing page since December 26, 2026), a reading width. No script of its own (only site.js, the wheel's glide every page has). privacy.html is the same. */
   @font-face { font-family: "Zilla Slab"; font-weight: 300 599; src: url("/assets/fonts/zilla-slab-500-latin.woff2") format("woff2"); font-display: swap; }
@@ -65,9 +64,11 @@
   .lg { max-width: calc(40rem + 2 * var(--m)); margin: 0 auto; padding: clamp(104px, 15vh, 156px) var(--m) clamp(72px, 12vh, 140px); font: 400 clamp(18px, 1.3vw, 19px)/1.6 "Zilla Slab", Rockwell, Georgia, serif; }
   .lg h1 { font-size: clamp(46px, 6.4vw, 88px); }
   .lg-date { margin-top: 1.1em; color: #566074; }
-  .lg-sub { margin-top: 1.4em; font-size: 1.25em; font-weight: 700; line-height: 1.3; }
+  .lg-sub { margin-top: 1.4em; font-size: 1.25em; font-weight: 700; line-height: 1.3; text-wrap: balance; }
   .lg-h { margin-top: 2.1em; font: 400 clamp(23px, 1.9vw, 28px)/1.05 var(--caps); text-transform: uppercase; letter-spacing: .006em; }
   .lg p, .lg ul { margin-top: .85em; }
+  .lg p, .lg li { text-wrap: pretty; }
+  .lg-k { margin: 1.25em 0 0; font-size: 1.05em; font-weight: 700; line-height: 1.3; } .lg .lg-h + .lg-k { margin-top: .7em; } .lg .lg-k + p, .lg .lg-k + ul { margin-top: .2em; }
   .lg .lg-h + p, .lg .lg-h + ul { margin-top: .55em; }
   .lg p + ul { margin-top: .45em; }
   .lg ul { list-style: disc; padding-left: 1.25em; }
@@ -76,6 +77,7 @@
   .lg a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: var(--hue); overflow-wrap: anywhere; }
   .lg a:hover { text-decoration-thickness: 3px; }
   .lg-phone { white-space: nowrap; }
+  @media print { .lg-h, .lg-k { break-after: avoid; } }      /* (a heading is never the last line of a printed page) */
 </style>
 </head>
 <body>
@@ -95,56 +97,88 @@
 <main class="lg">
   <h1 class="caps">Terms of Service</h1>
 
-  <h2 class="lg-sub">Website Care Agreement: Essentials Plan</h2>
-  <p class="lg-date">Nov 29, 2026</p>
+  <h2 class="lg-sub">Website Agreement: Renting or Buying</h2>
+  <p class="lg-date">Dec 29, 2026</p>
 
-  <p>This is a month-to-month plan: you pay the monthly price shown on your payment link, there is no minimum, and you can cancel anytime.</p>
+  <p>You can rent a website from me by the month, or buy one for one price. Section&nbsp;1 is renting, section&nbsp;2 is buying, section&nbsp;3 is the add-ons, and the rest is for everyone.</p>
   <p>This agreement is between John Oskwarek, operating as Mediocre Markup (“I” or “me”) and the business that accepts these terms (“you”).</p>
   <ul>
-    <li>No cancellation fee.</li>
-    <li>Your monthly price covers hosting, your Google profile, small updates and a monthly report.</li>
+    <li>Your website goes live within 14&nbsp;days after I have your photos, info and logins, usually sooner.</li>
+    <li>Renting is month to month: no setup fee, no minimum, no cancellation fee. Up to two rounds of changes before your website goes live are included. The website comes down at the end of your last paid month.</li>
+    <li>Buying is $1,750: $875 to start and $875 before the website goes live, or all $1,750 upfront. I design the homepage first, with up to two rounds of changes. If you don’t want to continue after seeing it, you get everything back. Once you approve it by email, $875 isn’t refundable (section&nbsp;9 has one exception). The website is yours once it’s live and you’ve paid in full.</li>
     <li>You own your accounts, listings, photos and business info. I only get limited access.</li>
     <li>I never change your name, address, phone, hours or prices without asking you first.</li>
     <li>I promise the work, not rankings or a number of customers.</li>
   </ul>
 
-  <h3 class="lg-h">1. What I do for you</h3>
-  <p>Starting on the day you accept these terms and first pay, I provide the Essentials plan for your business and its website.</p>
+  <h3 class="lg-h">1. Renting the website</h3>
+  <h4 class="lg-k">What you get</h4>
+  <p>I design and build your website, then look after it for as long as you rent it. It goes live within 14&nbsp;days after I have your photos, info and logins, usually sooner.</p>
+  <p>Up to two rounds of changes before it goes live are included. A round is one email with everything you want changed. After that, changes come out of your 3 small updates a month, or are quoted separately if they’re bigger.</p>
   <p>Every month:</p>
   <ul>
-    <li>Website hosting, security (Cloudflare), backups and downtime alerts</li>
-    <li>2 to 4 posts on your Google Business Profile</li>
+    <li>Website hosting, security through Cloudflare, backups and downtime alerts</li>
     <li>Up to 3 small website updates a month (text, photos, hours, prices), each about 30 minutes of work or less, usually done within 2 business days. Unused updates do not roll over</li>
+    <li>Basic SEO and AI-search updates</li>
     <li>A monthly report showing how people found and contacted you, and what I did</li>
   </ul>
-  <p>Set up once, within 14 days after I have your access and info:</p>
-  <ul>
-    <li>Your Google Business Profile completed and optimized</li>
-    <li>Your name, address and phone number matching on the main listings (Google, Bing, Apple Maps, Yelp, Facebook)</li>
-    <li>A review kit: a short review link and a QR sign for your shop</li>
-    <li>Two add-ons we pick together (for example: booking button, automatic review requests, lead alerts, email signup, FAQ page)</li>
-  </ul>
   <p>Every year you stay: after 12 months in a row, a free visual refresh (existing pages only, no new pages) of your site’s design at your request.</p>
-  <p>Anything beyond this (new pages, a store, ads, extra updates) I’ll quote separately before I start.</p>
-
-  <h3 class="lg-h">2. Price and billing</h3>
-  <p>The plan costs the monthly price shown on your payment link, charged to your card through Stripe on the day you sign up and on the same day each month. The Essentials plan has no setup fee and no hidden fees.</p>
+  <h4 class="lg-k">Billing</h4>
+  <p>Renting costs $150 a month, charged through Stripe on the day you sign up and on the same day each month. Your first payment starts the build. There is no setup fee and no hidden fees. You buy your domain in your own name and pay to renew it. If you don’t have one yet, I can help you buy one.</p>
+  <p>If your website isn’t live before your second payment is due, I pause billing until it is. You don’t owe for the pause, your price stays the same, and the next payment is on your usual date after it goes live. If your website is ready and you’re only asking for extra changes, past the two rounds, it counts as ready to go live, so billing isn’t paused.</p>
   <p>The price you sign up at stays the same for as long as your subscription stays active without a break. If I raise prices for new clients, yours doesn’t change.</p>
   <p>If a payment fails, I’ll let you know. If it isn’t fixed within 14 days, I can pause the service until it is.</p>
-
-  <h3 class="lg-h">3. Month-to-month, cancel anytime</h3>
-  <p>There is no minimum term. You can cancel anytime by emailing me at <!--email_off-->mediocremarkup@outlook.com<!--/email_off-->. Cancel before your next billing date and you won’t be charged again. I don’t refund a month that’s already paid.</p>
-  <p>If you cancel:</p>
+  <h4 class="lg-k">Cancelling</h4>
+  <p>There is no minimum term. You can cancel anytime by emailing me at <!--email_off--><a href="mailto:hello@mediocremarkup.com">hello@mediocremarkup.com</a><!--/email_off-->. Cancel before your next billing date and you won’t be charged again. I don’t refund a month that’s already paid (section&nbsp;9 has one exception).</p>
+  <h4 class="lg-k">Who owns the website</h4>
+  <p>I do. The website is rented, not sold. You can use it while your subscription is active, and it comes down if you cancel or stop paying. The website files, tools and code stay mine. I can reuse general code, sections and tools in other projects, but never your branding or content.</p>
+  <h4 class="lg-k">When you leave</h4>
   <ul>
-    <li>Your service runs until the end of the month you’ve paid for.</li>
+    <li>Your service runs until the end of the month you’ve paid for. Then the website comes down.</li>
     <li>I’ll help you move your domain and listings to you or your next provider, and restore them to how they were when I started, as far as my records from setup allow.</li>
     <li>I’ll remove myself from your Google, Bing, Apple, Yelp, Facebook and other accounts, and delete the logins you gave me.</li>
-    <li>The website is rented, not sold, so it comes down at the end of the paid month.</li>
   </ul>
 
-  <h3 class="lg-h">4. What you own and what you rent</h3>
-  <p>You own your domain name, your accounts and listings (Google, Bing, Apple, Yelp, Facebook, Booksy and others), your logo, photos, text, customer information and business information. I never become the owner of any of your accounts. You add me as a manager or helper with limited access, and you can remove me at any time. You give me permission to use your logo, photos, text and business info to do this work.</p>
-  <p>The website I build is rented, not sold. You can use it while your subscription is active, and it comes down if you cancel or stop paying. The website files, tools, code and templates stay mine. Your logo, photos, text and customer information stay yours, and I won’t reuse them for anyone else.</p>
+  <h3 class="lg-h">2. Buying the website</h3>
+  <h4 class="lg-k">What you get</h4>
+  <p>I design the homepage first, with up to two rounds of changes (a round is one email with everything you want changed). After that, you approve it by email, or stop and get everything back. Once you approve it, I build the rest of your website. It goes live within 14&nbsp;days after I have your photos, info and logins, usually sooner. For 30 days after it goes live, I fix anything broken or not right for free. Other changes are quoted separately, unless you add site care (section 3).</p>
+  <h4 class="lg-k">Hosting</h4>
+  <p>Your website goes on your own Cloudflare account, and I set the account up with you. Cloudflare’s free plan covers most small business sites, and Cloudflare sets its own prices. You can pick one of these instead:</p>
+  <ul>
+    <li>Another host that can run the website. I give you the files and help with one move. I’m not responsible for that host.</li>
+    <li>Me, but only while you pay for site care (section 3). If site care ends, I keep your website up for another 30 days and help you move it.</li>
+  </ul>
+  <h4 class="lg-k">Billing</h4>
+  <p>Buying costs $1,750: $875 to start and $875 before the website goes live, or all $1,750 upfront. I don’t charge a monthly fee, unless you add site care or the Google profile (section 3). You buy your domain in your own name and pay to renew it. If you don’t have one yet, I can help you buy one.</p>
+  <h4 class="lg-k">Cancelling</h4>
+  <p>You can cancel by emailing me at <!--email_off--><a href="mailto:hello@mediocremarkup.com">hello@mediocremarkup.com</a><!--/email_off-->.</p>
+  <ul>
+    <li>If you don’t want to continue after seeing the homepage, or you stop before that, you get everything back and I keep the design.</li>
+    <li>Once you approve the homepage by email, $875 isn’t refundable (section&nbsp;9 has one exception). If you stop after that but before the website goes live, you don’t owe the rest, I refund anything you’ve paid above $875, and you don’t get the website.</li>
+    <li>If you add site care or the Google profile, you can cancel those anytime.</li>
+  </ul>
+  <h4 class="lg-k">Who owns the website</h4>
+  <p>You do, once it’s live and you’ve paid in full. Then the finished website is yours: its pages, design, files and code. I can reuse general code, sections and tools in other projects, but never your branding or content.</p>
+  <h4 class="lg-k">When you leave</h4>
+  <ul>
+    <li>A website that’s live and paid for in full stays yours. On your own Cloudflare account or another host, it stays up.</li>
+    <li>If I host it, it stays up for another 30 days after site care ends, and I help you move it.</li>
+    <li>I’ll remove myself from your Cloudflare, Google and other accounts, and delete the logins you gave me.</li>
+  </ul>
+
+  <h3 class="lg-h">3. Add-ons</h3>
+  <p>These can be added once we’re working together:</p>
+  <ul>
+    <li>Site care, $50 a month, only for a website you bought from me: up to 3 small updates a month (the same rules as in section 1), done ahead of requests from buyers without site care, plus backups, downtime alerts and basic upkeep. While you have site care, I can host your website too (section 2). Your price stays the same for as long as you stay subscribed without a break. Without site care you keep the website, and changes are quoted separately.</li>
+    <li>Google profile, $50 a month, whether you rent or buy: your Google Business Profile set up, 2 posts a month, your photos kept current with ones you send me, and your hours and info kept correct. The $50 is for my work. The profile itself is free from Google.</li>
+    <li>Listings cleanup, $100 once: your name, address and phone number matching on Google, Bing, Apple Maps, Yelp and Facebook. I get your OK before I change anything.</li>
+  </ul>
+  <p>I set up the Google profile and do the listings cleanup within 14&nbsp;days after I have your info and logins, usually sooner.</p>
+  <p>The two monthly ones are billed and cancelled the way renting is: no minimum, cancel anytime by email, and they run until the end of the month you’ve paid for.</p>
+  <p>Anything beyond this (new pages, a store, ads, extra updates) I’ll quote separately before I start.</p>
+
+  <h3 class="lg-h">4. What is always yours</h3>
+  <p>Rent or buy, you own your domain name, your accounts and listings (Google, Bing, Apple, Yelp, Facebook, Booksy and others), your logo, photos, text, customer information and business information. I never become the owner of any of your accounts. You add me as a manager or helper with limited access, and you can remove me at any time. You give me permission to use your logo, photos, text and business info to do this work, and I won’t reuse them for anyone else.</p>
 
   <h3 class="lg-h">5. My promises</h3>
   <p>While I manage your accounts, I promise to:</p>
@@ -161,23 +195,25 @@
   <h3 class="lg-h">6. What I need from you</h3>
   <ul>
     <li>One 20 to 30 minute session at the start, so I can get access to your accounts (some verification codes go to your phone or email).</li>
+    <li>Your OK by email on the list of pages and features, before I build. That list is part of this agreement.</li>
+    <li>If you’re buying, your OK by email on the homepage, before I build the rest.</li>
     <li>Your business info: hours, services, prices, photos you’re OK with me using, and permission to show anyone pictured. You confirm you have the right to use the photos, text and info you give me, and that they are accurate.</li>
     <li>A quick reply, ideally within 3 business days, when I ask you to confirm something.</li>
     <li>Keeping your own accounts, domain and listings active. If you lose access to one, tell me.</li>
   </ul>
-  <p>If I’m waiting on you, the work waits too, and the monthly price stays the same.</p>
+  <p>If I’m waiting on you, the work and the go-live date wait too. Once your website is live, or counts as ready to go live (section 1), monthly payments continue while I wait.</p>
 
   <h3 class="lg-h">7. No guarantees</h3>
   <p>I work to get you found and contacted more often, but I can’t promise a ranking, a number of calls, customers or sales. Google, Apple, Yelp and AI tools like ChatGPT decide their own results, and they change often. You’re paying for the work, not a guaranteed result.</p>
 
   <h3 class="lg-h">8. Other companies’ tools</h3>
-  <p>I use outside services such as Cloudflare, Google, Apple, Yelp, Stripe and Booksy. They have their own rules, prices and outages, and I don’t control them. If one changes its rules or goes down, I’ll tell you and work around it where I can, but I’m not responsible for their actions. If a tool you use has its own fee, you pay that company directly.</p>
+  <p>I use outside services such as Cloudflare, Google, Apple, Yelp, Stripe and Booksy. They have their own rules, prices and outages, and I don’t control them. If one changes its rules or goes down while I’m working for you, I’ll tell you and work around it where I can, but I’m not responsible for their actions. If a tool you use has its own fee, you pay that company directly.</p>
 
   <h3 class="lg-h">9. Liability and general terms</h3>
   <ul>
-    <li>I’ll do the work with reasonable care. To the extent the law allows, my total responsibility to you for any problem is limited to what you paid me in the 3 months before it happened.</li>
+    <li>I’ll do the work with reasonable care. To the extent the law allows, my total responsibility to you for any problem is limited to what you paid me in the 12 months before it happened if you rent, or the total you paid for the website if you bought it.</li>
     <li>I’m not responsible for lost income or indirect losses.</li>
-    <li>Either of us can end this agreement under section 3. I can also end it, with 14 days’ notice, if the relationship isn’t working.</li>
+    <li>You can cancel as sections 1 to 3 say, and I can end a rental or an add-on the same way. I can also end this agreement, with 14 days’ notice, if the relationship isn’t working. One exception to the refund rules: if I end it before your website is live, or you stop before then because I’m more than two weeks late, you get back everything you’ve paid for it. If I end it because you stopped answering or paying, it counts as you cancelling. A website that’s live and you’ve paid for in full stays yours either way.</li>
     <li>Changes to this agreement must be in writing (text or email counts) and agreed by both of us.</li>
     <li>This agreement follows Florida law, and any dispute is handled in St.&nbsp;Johns County, Florida.</li>
     <li>This is the whole agreement between us and replaces anything said before.</li>
@@ -187,12 +223,12 @@
   <p>Unless you tell me otherwise, I may show your business name, your website and the results of this work (like a before/after or a short quote from you) in my portfolio and marketing. Tell me anytime and I’ll take it down.</p>
 
   <h3 class="lg-h">Acceptance</h3>
-  <p>By checking the box and paying through my Stripe link, you agree to these terms. You confirm you are authorized to accept them for your business. You can also sign a copy if you prefer.</p>
+  <p>By checking the box and paying through my Stripe link, or by signing a copy, you agree to these terms. You confirm you are authorized to accept them for your business.</p>
 </main>
 
 <!-- phone:end -->
 <footer class="foot-small" data-phone><div class="foot-end"><nav class="foot-links" aria-label="More pages"><a class="key line nav" href="/web-design"><span class="k-in"><span class="k-w"><span>Services &amp; pricing</span></span></span></a><a class="key line nav" href="/support"><span class="k-in"><span class="k-w"><span>Support</span></span></span></a><a class="key line nav" href="/terms" aria-current="page"><span class="k-in"><span class="k-w"><span>Terms</span></span></span></a><a class="key line nav" href="/privacy"><span class="k-in"><span class="k-w"><span>Privacy</span></span></span></a></nav><p class="foot-row">St.&nbsp;Johns, Florida. © 2026 Mediocre Markup</p></div></footer>
-<dialog class="menu" id="menu" aria-label="Menu" data-phone><div class="menu-in"><p class="menu-top"><a class="menu-mark" href="/" aria-label="Mediocre Markup: home"><svg aria-hidden="true" focusable="false" viewBox="0 -0.5 1150 754"></svg></a><button class="key line nav" type="button" data-shut><span class="k-in"><span class="k-w"><span>Close</span></span></span></button></p><nav class="menu-links" aria-label="This site"><a href="/#kc"><span>Work</span></a><a href="/#offer" aria-label="What’s the deal?"><span>What’s the deal<b class="qq" aria-hidden="true">??</b></span></a><a href="/web-design"><span>Services <i class="amp">&amp;</i> pricing</span></a></nav><div class="menu-end"><a class="key" href="mailto:hello@mediocremarkup.com?subject=Start%20mine&amp;body=Hey%20Jack%2C%20start%20mine.%0A%0AMy%20business%3A%20%0AMy%20website%20(if%20I%20have%20one)%3A%20%0A" aria-label="Start mine: email Jack"><span class="k-in"><span class="k-w"><span data-t="Start mine">Start mine</span></span><i class="k-c" aria-hidden="true"></i></span></a><p class="menu-more"><a class="key line nav" href="/support"><span class="k-in"><span class="k-w"><span>Support</span></span></span></a><a class="key line nav" href="/terms" aria-current="page"><span class="k-in"><span class="k-w"><span>Terms</span></span></span></a><a class="key line nav" href="/privacy"><span class="k-in"><span class="k-w"><span>Privacy</span></span></span></a></p></div></div></dialog>
+<dialog class="menu" id="menu" aria-label="Menu" data-phone><div class="menu-in"><p class="menu-top"><a class="menu-mark" href="/" aria-label="Mediocre Markup: home"><svg aria-hidden="true" focusable="false" viewBox="0 -0.5 1150 754"></svg></a><button class="key line nav" type="button" data-shut><span class="k-in"><span class="k-w"><span>Close</span></span></span></button></p><nav class="menu-links" aria-label="This site"><a href="/#kc"><span>Work</span></a><a href="/#offer" aria-label="What’s the deal?"><span>What’s the deal<b class="qq" aria-hidden="true">??</b></span></a><a href="/web-design"><span>Services <i class="amp">&amp;</i> pricing</span></a></nav><div class="menu-end"><a class="key" href="mailto:hello@mediocremarkup.com?subject=Start%20mine&amp;body=Hey%20Jack%2C%20start%20mine.%0A%0AMy%20business%3A%20%0AMy%20website%20(if%20I%20have%20one)%3A%20%0A" aria-label="Start mine: email Jack" data-event="hire_me_click"><span class="k-in"><span class="k-w"><span data-t="Start mine">Start mine</span></span><i class="k-c" aria-hidden="true"></i></span></a><p class="menu-more"><a class="key line nav" href="/support"><span class="k-in"><span class="k-w"><span>Support</span></span></span></a><a class="key line nav" href="/terms" aria-current="page"><span class="k-in"><span class="k-w"><span>Terms</span></span></span></a><a class="key line nav" href="/privacy"><span class="k-in"><span class="k-w"><span>Privacy</span></span></span></a></p></div></div></dialog>
 <div class="nomail" hidden><p class="nm-say" role="status">No email app opened? Write to <b>hello@mediocremarkup.com</b></p><button class="nm-copy" type="button">Copy the address</button><button class="nm-x" type="button" aria-label="Close">×</button></div>
 <!-- /phone:end -->
 </body>

@@ -23,6 +23,8 @@
 <!-- seo:end -->
 
 
+
+
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/svg+xml" href="/assets/brand/icon.svg?v=2">
@@ -34,8 +36,8 @@
 <!-- Two looks: a computer has page.css and the styles written below; a phone has the home page's (pro.css) and small.css. -->
 <link rel="stylesheet" href="/page-5ce660c31a.css" media="not screen and (max-width: 960px)">
 <!-- phone:head -->
-<link rel="stylesheet" href="/pro-096b99dcd6.css" media="screen and (max-width: 960px)">
-<link rel="stylesheet" href="/small-6e3741dc75.css" media="screen and (max-width: 960px)">
+<link rel="stylesheet" href="/pro-1438c72d15.css" media="screen and (max-width: 960px)">
+<link rel="stylesheet" href="/small-a4f3bf2b74.css" media="screen and (max-width: 960px)">
 <style>@media not screen and (max-width: 960px) { [data-phone], .nomail { display: none !important; } } @media screen and (max-width: 960px) { [data-pc] { display: none !important; } }</style>
 <script>(function(){var e=document.documentElement;e.classList.add("js");try{var t=(location.search.match(/[?&]face=(barlow|franklin|zilla)\b/)||[])[1];t?sessionStorage.setItem("mm-face",t):t=sessionStorage.getItem("mm-face"),t&&t!=="zilla"&&e.classList.add("face-"+t)}catch{}var r=matchMedia("(prefers-reduced-motion: reduce)").matches;e.classList.add(r?"calm":"motion"),r||e.classList.add("rv"),setTimeout(function(){window.mmUp||e.classList.remove("rv","js")},2500),addEventListener("error",function(a){var s=a.target&&(a.target.src||a.target.href);if(!(!s||!/^(SCRIPT|LINK)$/.test(a.target.tagName)||s.indexOf(location.origin)!==0)){try{if(sessionStorage.getItem("mm-again"))return;sessionStorage.setItem("mm-again","1")}catch{return}setTimeout(function(){location.reload()},1500)}},!0)})();</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HD0FMLHVN6"></script>
@@ -45,19 +47,20 @@
   gtag('js', new Date());
   gtag('config', 'G-HD0FMLHVN6');
   document.addEventListener('click', function (event) {
-    const link = event.target.closest('a[href^="mailto:"]');
-    if (link && /^hire me\b/i.test((link.getAttribute('aria-label') || link.textContent).trim())) {
-      gtag('event', 'hire_me_click');
-    }
+    const link = event.target.closest('a[href]');
+    if (!link) return;
+    const hire = /^mailto:/.test(link.getAttribute('href')) && /^hire me\b/i.test((link.getAttribute('aria-label') || link.textContent).trim());
+    const name = link.dataset.event || (hire ? 'hire_me_click' : '');
+    if (name) gtag('event', name);
   });
 </script>
-<script src="/page-b9fe2c42d7.js" defer></script>
+<script src="/page-e8ddfc8e2d.js" defer></script>
 <!-- /phone:head -->
 <script src="/site-054a56773f.js" defer></script>
 <!-- The site's other pages are got ready while a pointer rests on a link to one (or a finger presses it), so they open at once. Browsers that do not know this ignore it. -->
 <script type="speculationrules">{"prerender":[{"where":{"href_matches":["/","/web-design","/support","/terms","/privacy"]},"eagerness":"moderate"}]}</script>
 <style media="not screen and (max-width: 960px)">
-  /* A legal page, kept low-profile: linked only from the home page's small print, noindex, not in the sitemap.
+  /* A legal page: noindex, not in the sitemap.
      The home page's stylesheet (its colours, the capitals, the bar), the title in the capitals, the words in the
      site's text face (Zilla Slab, as on the home page and the pricing page since December 26, 2026), a reading width. No script of its own (only site.js, the wheel's glide every page has). terms.html is the same. */
   @font-face { font-family: "Zilla Slab"; font-weight: 300 599; src: url("/assets/fonts/zilla-slab-500-latin.woff2") format("woff2"); font-display: swap; }
@@ -68,6 +71,7 @@
   .lg-sub { margin-top: 1.4em; font-size: 1.25em; font-weight: 700; line-height: 1.3; }
   .lg-h { margin-top: 2.1em; font: 400 clamp(23px, 1.9vw, 28px)/1.05 var(--caps); text-transform: uppercase; letter-spacing: .006em; }
   .lg p, .lg ul { margin-top: .85em; }
+  .lg p, .lg li { text-wrap: pretty; }
   .lg .lg-h + p, .lg .lg-h + ul { margin-top: .55em; }
   .lg p + ul { margin-top: .45em; }
   .lg ul { list-style: disc; padding-left: 1.25em; }
@@ -76,6 +80,7 @@
   .lg a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: var(--hue); overflow-wrap: anywhere; }
   .lg a:hover { text-decoration-thickness: 3px; }
   .lg .lg-contact { margin-top: 2.2em; }
+  @media print { .lg-h, .lg-k { break-after: avoid; } }      /* (a heading is never the last line of a printed page) */
 </style>
 </head>
 <body>
@@ -94,7 +99,7 @@
 
 <main class="lg">
   <h1 class="caps">Privacy Policy</h1>
-  <p class="lg-date">Last updated: November 29, 2026</p>
+  <p class="lg-date">Last updated: December 29, 2026</p>
 
   <p>Mediocre Markup (“I”, “me”) is a web design and local marketing service in St.&nbsp;Johns, Florida. This page explains what information I collect and how I use it.</p>
 
@@ -103,25 +108,32 @@
     <li>Contact details you give me, like your name, email, phone number and business name.</li>
     <li>Business information you share so I can do the work, like hours, services, photos and access to your business accounts.</li>
     <li>Payment details. Payments are handled by Stripe. I never see or store your full card number.</li>
-    <li>Basic website visit data, like which pages are viewed, if I use analytics on this site.</li>
+    <li>Basic website visit data, through Google Analytics, like which pages are viewed, which buttons are pressed, what kind of device and browser is used, and roughly where a visitor is.</li>
   </ul>
 
   <h2 class="lg-h">How I use it</h2>
   <ul>
     <li>To provide the services you signed up for, to contact you about them, and to bill you.</li>
     <li>To show your business name, website and results in my portfolio and marketing, unless you tell me not to (see section 10 of my terms).</li>
-    <li>I don’t sell your information or use it for anything unrelated to your service.</li>
+    <li>I don’t sell your information or use it for anything that isn’t on this page.</li>
   </ul>
 
   <h2 class="lg-h">Who I share it with</h2>
   <ul>
-    <li>Service providers I need to do the work, such as Stripe for payments and the platforms I manage for you (Google, Apple, Yelp, Facebook and similar). They have their own privacy policies.</li>
+    <li>Service providers I need to do the work, such as Stripe for payments, Google Analytics for visit data, Cloudflare for hosting and visit counts, and the platforms I manage for you (Google, Apple, Yelp, Facebook and similar). They have their own privacy policies.</li>
     <li>Anyone the law requires me to share it with.</li>
+  </ul>
+
+  <h2 class="lg-h">Google Analytics and cookies</h2>
+  <ul>
+    <li>I use Google Analytics to see how people use this website. It uses cookies: small files saved in your browser that tell one visitor from another.</li>
+    <li>That visit data goes to Google. Here’s <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>.</li>
+    <li>You can opt out with <a href="https://tools.google.com/dlpage/gaoptout">Google’s browser add-on</a> (on a computer).</li>
   </ul>
 
   <h2 class="lg-h">Security</h2>
   <ul>
-    <li>I keep logins in a password manager, limit who has access, and delete access when our work ends.</li>
+    <li>I keep logins in a password manager, never share them, and delete them when our work ends.</li>
   </ul>
 
   <h2 class="lg-h">Your choices</h2>
@@ -134,7 +146,7 @@
 
 <!-- phone:end -->
 <footer class="foot-small" data-phone><div class="foot-end"><nav class="foot-links" aria-label="More pages"><a class="key line nav" href="/web-design"><span class="k-in"><span class="k-w"><span>Services &amp; pricing</span></span></span></a><a class="key line nav" href="/support"><span class="k-in"><span class="k-w"><span>Support</span></span></span></a><a class="key line nav" href="/terms"><span class="k-in"><span class="k-w"><span>Terms</span></span></span></a><a class="key line nav" href="/privacy" aria-current="page"><span class="k-in"><span class="k-w"><span>Privacy</span></span></span></a></nav><p class="foot-row">St.&nbsp;Johns, Florida. © 2026 Mediocre Markup</p></div></footer>
-<dialog class="menu" id="menu" aria-label="Menu" data-phone><div class="menu-in"><p class="menu-top"><a class="menu-mark" href="/" aria-label="Mediocre Markup: home"><svg aria-hidden="true" focusable="false" viewBox="0 -0.5 1150 754"></svg></a><button class="key line nav" type="button" data-shut><span class="k-in"><span class="k-w"><span>Close</span></span></span></button></p><nav class="menu-links" aria-label="This site"><a href="/#kc"><span>Work</span></a><a href="/#offer" aria-label="What’s the deal?"><span>What’s the deal<b class="qq" aria-hidden="true">??</b></span></a><a href="/web-design"><span>Services <i class="amp">&amp;</i> pricing</span></a></nav><div class="menu-end"><a class="key" href="mailto:hello@mediocremarkup.com?subject=Start%20mine&amp;body=Hey%20Jack%2C%20start%20mine.%0A%0AMy%20business%3A%20%0AMy%20website%20(if%20I%20have%20one)%3A%20%0A" aria-label="Start mine: email Jack"><span class="k-in"><span class="k-w"><span data-t="Start mine">Start mine</span></span><i class="k-c" aria-hidden="true"></i></span></a><p class="menu-more"><a class="key line nav" href="/support"><span class="k-in"><span class="k-w"><span>Support</span></span></span></a><a class="key line nav" href="/terms"><span class="k-in"><span class="k-w"><span>Terms</span></span></span></a><a class="key line nav" href="/privacy" aria-current="page"><span class="k-in"><span class="k-w"><span>Privacy</span></span></span></a></p></div></div></dialog>
+<dialog class="menu" id="menu" aria-label="Menu" data-phone><div class="menu-in"><p class="menu-top"><a class="menu-mark" href="/" aria-label="Mediocre Markup: home"><svg aria-hidden="true" focusable="false" viewBox="0 -0.5 1150 754"></svg></a><button class="key line nav" type="button" data-shut><span class="k-in"><span class="k-w"><span>Close</span></span></span></button></p><nav class="menu-links" aria-label="This site"><a href="/#kc"><span>Work</span></a><a href="/#offer" aria-label="What’s the deal?"><span>What’s the deal<b class="qq" aria-hidden="true">??</b></span></a><a href="/web-design"><span>Services <i class="amp">&amp;</i> pricing</span></a></nav><div class="menu-end"><a class="key" href="mailto:hello@mediocremarkup.com?subject=Start%20mine&amp;body=Hey%20Jack%2C%20start%20mine.%0A%0AMy%20business%3A%20%0AMy%20website%20(if%20I%20have%20one)%3A%20%0A" aria-label="Start mine: email Jack" data-event="hire_me_click"><span class="k-in"><span class="k-w"><span data-t="Start mine">Start mine</span></span><i class="k-c" aria-hidden="true"></i></span></a><p class="menu-more"><a class="key line nav" href="/support"><span class="k-in"><span class="k-w"><span>Support</span></span></span></a><a class="key line nav" href="/terms"><span class="k-in"><span class="k-w"><span>Terms</span></span></span></a><a class="key line nav" href="/privacy" aria-current="page"><span class="k-in"><span class="k-w"><span>Privacy</span></span></span></a></p></div></div></dialog>
 <div class="nomail" hidden><p class="nm-say" role="status">No email app opened? Write to <b>hello@mediocremarkup.com</b></p><button class="nm-copy" type="button">Copy the address</button><button class="nm-x" type="button" aria-label="Close">×</button></div>
 <!-- /phone:end -->
 </body>

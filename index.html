@@ -12,13 +12,13 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/brand/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <title>Web Design in St. Johns, FL | Mediocre Markup</title>
-<meta name="description" content="Mediocre Markup is Jack, a web designer for local businesses in St. Johns, FL. Your own design, not a template. Let’s make something that isn’t mediocre.">
+<meta name="description" content="Mediocre Markup is Jack, a web designer for local businesses in St. Johns, FL. Your own design, made for you. Let’s make something that isn’t mediocre.">
 <!-- seo:start · managed by the seo skill: edit seo.config.json and rerun apply.mjs, not these lines -->
 <link rel="canonical" href="https://mediocremarkup.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mediocre Markup">
 <meta property="og:title" content="Web Design in St. Johns, FL | Mediocre Markup">
-<meta property="og:description" content="Mediocre Markup is Jack, a web designer for local businesses in St. Johns, FL. Your own design, not a template. Let’s make something that isn’t mediocre.">
+<meta property="og:description" content="Mediocre Markup is Jack, a web designer for local businesses in St. Johns, FL. Your own design, made for you. Let’s make something that isn’t mediocre.">
 <meta property="og:url" content="https://mediocremarkup.com/">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://mediocremarkup.com/assets/brand/share.jpg">
@@ -33,7 +33,7 @@
   "@id": "https://mediocremarkup.com/#business",
   "name": "Mediocre Markup",
   "url": "https://mediocremarkup.com/",
-  "description": "Mediocre Markup is Jack's one-person web design and local marketing service in St. Johns, Florida. He builds websites for small local businesses and looks after them on a month-to-month plan: hosting, Google Business Profile work, small updates and a monthly report.",
+  "description": "Mediocre Markup is Jack's one-person web design and local marketing service in St. Johns, Florida. He builds websites for small local businesses to rent by the month, with hosting, small updates and a monthly report, or to buy outright. Google Business Profile work and a listings cleanup are add-ons.",
   "email": "hello@mediocremarkup.com",
   "address": {
     "@type": "PostalAddress",
@@ -61,7 +61,7 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Website design and build",
-          "description": "A website designed around your business, not a template: your number at the top, fast on a phone."
+          "description": "A website designed around your business: your number at the top, fast on a phone."
         }
       },
       {
@@ -69,7 +69,15 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Website hosting and care",
-          "description": "Website hosting, security, backups and downtime alerts, up to 3 small website updates a month, and a monthly report showing how people found and contacted you."
+          "description": "For a rented website: hosting, security through Cloudflare, backups and downtime alerts, up to 3 small website updates a month, and a monthly report showing how people found and contacted you."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Site care",
+          "description": "An add-on for a website you bought from me: up to 3 small updates a month, backups, downtime alerts and basic upkeep."
         }
       },
       {
@@ -77,7 +85,7 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Google Business Profile management",
-          "description": "Your Google Business Profile completed and optimized, then 2 to 4 posts on it every month, and a review kit: a short review link and a QR sign for your shop."
+          "description": "An add-on: your Google Business Profile set up, 2 posts on it a month, your photos kept current with ones you send, and your hours and info kept correct."
         }
       },
       {
@@ -85,7 +93,7 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Local listings",
-          "description": "Your business name, address and phone number matching on the main listings: Google, Bing, Apple Maps, Yelp and Facebook."
+          "description": "An add-on: your business name, address and phone number matching on Google, Bing, Apple Maps, Yelp and Facebook, with your approval."
         }
       }
     ]
@@ -106,14 +114,14 @@
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/mediocre-marker.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/zilla-slab-500-latin.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/nanum-pen-script-latin.woff2" crossorigin>
-<link rel="stylesheet" href="/ring-e7787b4b9b.css">
-<link rel="stylesheet" href="/pro-096b99dcd6.css">
-<script src="/ring-eb369f4d5e.js" defer></script>
-<script src="/page-b9fe2c42d7.js" defer></script>
-<script src="/redo-6a9e9531e3.js" defer></script>
+<link rel="stylesheet" href="/ring-15ede94fd0.css">
+<link rel="stylesheet" href="/pro-1438c72d15.css">
+<script src="/ring-8c2243153e.js" defer></script>
+<script src="/page-e8ddfc8e2d.js" defer></script>
+<script src="/redo-7d9273cffe.js" defer></script>
 <script src="/glide-148693f8a0.js" defer></script>
-<script src="/map-c0be9b4703.js" defer></script>
-<script src="/plane-d8a91b4ae4.js" defer></script>
+<script src="/map-31591a3a89.js" defer></script>
+<script src="/plane-d80f9ac70d.js" defer></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HD0FMLHVN6"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -121,10 +129,11 @@
   gtag('js', new Date());
   gtag('config', 'G-HD0FMLHVN6');
   document.addEventListener('click', function (event) {
-    const link = event.target.closest('a[href^="mailto:"]');
-    if (link && /^hire me\b/i.test((link.getAttribute('aria-label') || link.textContent).trim())) {
-      gtag('event', 'hire_me_click');
-    }
+    const link = event.target.closest('a[href]');
+    if (!link) return;
+    const hire = /^mailto:/.test(link.getAttribute('href')) && /^hire me\b/i.test((link.getAttribute('aria-label') || link.textContent).trim());
+    const name = link.dataset.event || (hire ? 'hire_me_click' : '');
+    if (name) gtag('event', name);
   });
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://mediocremarkup.com/#website","url":"https://mediocremarkup.com/","name":"Mediocre Markup","alternateName":"MediocreMarkup","inLanguage":"en-US","publisher":{"@id":"https://mediocremarkup.com/#business"}}</script>
@@ -145,15 +154,15 @@
         <i class="o-ring" aria-hidden="true"><i></i></i><i class="o-ring f" aria-hidden="true"><i></i></i>
         <div class="o-me"><i class="o-disk" aria-hidden="true"><canvas></canvas></i><span class="o-win"><i class="o-shade" aria-hidden="true"></i><span class="o-him"><img class="o-pic" src="/assets/hero/print/jack-smile.webp" width="900" height="823" alt="Jack, smiling, in sunglasses and a red bow tie" fetchpriority="high" draggable="false"><i class="o-glass" aria-hidden="true"><canvas></canvas></i><canvas class="o-lit" aria-hidden="true"></canvas></span></span></div>
         <a class="oc lead" href="#kc" data-work="kc" aria-label="Kidz Cutz website, on a computer. See it up close" style="--i:0;--j:-0.06;--rf:0.98;--h:-2;--inc:2;--s:1.25;--r:-1.5deg"><img class="st" src="/assets/work/ring2/kc-home.webp" width="960" height="600" alt="" decoding="async" draggable="false"><video data-src="/assets/work/ring2/kc-desk-play.mp4" poster="/assets/work/ring2/kc-home.webp" data-loop loop muted playsinline preload="none" aria-hidden="true"></video><i class="sc" aria-hidden="true"></i><span class="o-cap" aria-hidden="true"><b>Kidz Cutz</b><span>St. Johns</span></span></a>
-        <a class="oc" href="#kc" data-work="kc" aria-label="Kidz Cutz website: where to find them, on a computer. See it up close" style="--i:1;--j:0.02;--rf:1;--h:-2;--inc:2;--s:1;--r:2deg"><img class="st" src="/assets/work/ring2/kc-desk.webp" width="960" height="600" alt="" decoding="async" draggable="false"><i class="sc" aria-hidden="true"></i><span class="o-cap" aria-hidden="true"><b>Kidz Cutz</b><span>St. Johns</span></span></a>
+        <a class="oc yours" href="mailto:hello@mediocremarkup.com?subject=Start%20mine&amp;body=Hey%20Jack%2C%20start%20mine.%0A%0AMy%20business%3A%20%0AMy%20website%20(if%20I%20have%20one)%3A%20%0A" aria-label="Yours next. Start mine: email Jack" data-event="hire_me_click" style="--i:1;--j:0.02;--rf:1;--h:-2;--inc:2;--s:1;--r:2deg"><span class="st yn" aria-hidden="true"><span class="yn-in">Yours<br>next.</span></span><i class="sc" aria-hidden="true"></i><span class="o-cap" aria-hidden="true"><b>Yours next</b><span>Start mine</span></span></a>
         <div class="oc ph" data-work="kc" aria-hidden="true" style="--i:2;--j:-0.05;--rf:1.02;--h:-1;--inc:2;--s:1.02;--r:2.5deg"><img class="st" src="/assets/work/ring2/kc-phone.webp" width="390" height="844" alt="" decoding="async" draggable="false"><video data-src="/assets/work/ring2/kc-phone.mp4" poster="/assets/work/ring2/kc-phone.webp" muted playsinline preload="none" aria-hidden="true"></video><i class="sc" aria-hidden="true"></i></div>
-        <a class="oc yours" href="mailto:hello@mediocremarkup.com?subject=Start%20mine&amp;body=Hey%20Jack%2C%20start%20mine.%0A%0AMy%20business%3A%20%0AMy%20website%20(if%20I%20have%20one)%3A%20%0A" aria-label="Yours next. Start mine: email Jack" style="--i:3;--j:0.04;--rf:1;--h:-2;--inc:2;--s:0.96;--r:1.5deg"><span class="st yn" aria-hidden="true"><span class="yn-in">Yours<br>next.</span></span><i class="sc" aria-hidden="true"></i><span class="o-cap" aria-hidden="true"><b>Yours next</b><span>Start mine</span></span></a>
-        <div class="oc ph" data-work="kc" aria-hidden="true" style="--i:4;--j:-0.03;--rf:0.98;--h:-1;--inc:2;--s:1.02;--r:-2.5deg"><img class="st" src="/assets/work/ring2/kc-visit-phone.webp" width="390" height="844" alt="" decoding="async" draggable="false"><i class="sc" aria-hidden="true"></i></div>
+        <a class="oc" href="#kc" data-work="kc" aria-label="Kidz Cutz website: where to find them, on a computer. See it up close" style="--i:3;--j:0.04;--rf:1;--h:-2;--inc:2;--s:0.96;--r:1.5deg"><img class="st" src="/assets/work/ring2/kc-desk.webp" width="960" height="600" alt="" decoding="async" draggable="false"><i class="sc" aria-hidden="true"></i><span class="o-cap" aria-hidden="true"><b>Kidz Cutz</b><span>St. Johns</span></span></a>
+        <a class="oc ph yours" tabindex="-1" aria-hidden="true" href="mailto:hello@mediocremarkup.com?subject=Start%20mine&amp;body=Hey%20Jack%2C%20start%20mine.%0A%0AMy%20business%3A%20%0AMy%20website%20(if%20I%20have%20one)%3A%20%0A" data-event="hire_me_click" style="--i:4;--j:-0.03;--rf:0.98;--h:-1;--inc:2;--s:1.02;--r:-2.5deg"><span class="st yn" aria-hidden="true"><span class="yn-in">Yours<br>next.</span></span><i class="sc" aria-hidden="true"></i></a>
     </div>
-    <p class="me-say" data-phone><b>I’m Jack, 17.</b> <span>I design and build every site from scratch, in St.&nbsp;Johns, Florida.</span></p>
+    <p class="me-say" data-phone><b>I’m Jack, 17.</b> <span>I design and build every site myself, in St.&nbsp;Johns, Florida.</span></p>
     <div class="say">
       <p class="say-line"><span class="s-pc"><span>I’m Jack, <span class="old">17.</span></span> <span>I&nbsp;can fix&nbsp;that.</span></span></p>
-      <p class="say-pen"><span class="s-pc">I design and build websites from scratch, for local businesses in St.&nbsp;Johns, Florida.</span></p>
+      <p class="say-pen"><span class="s-pc">I design and build websites for local businesses in St.&nbsp;Johns, Florida.</span></p>
       <a class="key" id="start" href="mailto:hello@mediocremarkup.com?subject=Start%20mine&amp;body=Hey%20Jack%2C%20start%20mine.%0A%0AMy%20business%3A%20%0AMy%20website%20(if%20I%20have%20one)%3A%20%0A" aria-label="Hire me, start mine: email Jack"><span class="k-in"><span class="k-w"><span data-t="Hire me!"><span class="s-pc">Hire me!</span><span class="s-ph" data-phone>Start mine</span></span></span><i class="k-c" aria-hidden="true"></i></span></a>
     </div>
   </section>
@@ -170,8 +179,8 @@
       <div class="t-dude" data-sc=".96,.5"><span class="rise"><span class="shot"><picture><source media="(max-width: 960px)" srcset="/assets/meme/trade-line-560.webp" width="6677" height="1266"><img src="/assets/meme/trade-rim-472.webp" width="5192" height="1068" loading="lazy" decoding="async" alt="A man in a suit, printed in navy like a photocopy, his tie coloured in red, rubbing his hands together: the trade offer meme"></picture></span></span></div>
       <div class="t-yours"><h3 class="wr" data-sc=".92,.7">you receive:</h3>
         <ol><li data-sc=".95,.72"><b class="wr">A site built to get calls.<i class="an" data-phone aria-hidden="true"> and,</i></b> <span class="mr"><span>Your number at the top. Fast on a phone.</span></span></li>
-        <li data-sc=".95,.72"><b class="wr"><i>and,</i> your own design.<i class="an" data-phone aria-hidden="true"> and!</i></b> <span class="mr"><span>Made around what you do. Not a template with your name on it.</span></span></li>
-        <li data-sc=".95,.72"><b class="wr"><i>and!</i> all of it in your name.</b> <span class="mr"><span>Your domain, listings and accounts. Yours&nbsp;to&nbsp;keep.</span></span></li></ol></div>
+        <li data-sc=".95,.72"><b class="wr"><i>and,</i> your own design.<i class="an" data-phone aria-hidden="true"> and!</i></b> <span class="mr"><span>Made for your business, around what you do.</span></span></li>
+        <li data-sc=".95,.72"><b class="wr"><i>and!</i> <span class="s-pc">all of it in your name.</span><span class="s-ph" data-phone>your domain in your name.</span></b> <span class="mr"><span>Your domain, listings and accounts. Yours&nbsp;to&nbsp;keep.</span></span></li></ol></div>
       <p class="t-deal"><a class="deal" href="mailto:hello@mediocremarkup.com?subject=Deal.&amp;body=Hi%20Jack%2C%20deal.%0A%0AMy%20business%3A%20%0AMy%20website%20(if%20I%20have%20one)%3A%20%0A" aria-label="Deal? Email Jack"><span class="d-pc"><span class="dts"><i>.</i><i>.</i><i>.</i><i>.</i><i>.</i></span> <span class="dw">deal?</span></span><span class="key d-key" data-phone><span class="k-in"><span class="k-w"><span><span class="dts"><i>.</i><i>.</i><i>.</i><i>.</i><i>.</i></span> <span class="dw">deal?</span></span></span><i class="k-c"></i></span></span></a></p>
       <p class="t-more"><a class="key alt" href="/web-design"><span class="k-in"><span class="k-w"><span data-t="See the prices">See the prices</span></span><i class="k-c" aria-hidden="true"></i></span></a></p>
     </div>
@@ -199,7 +208,7 @@
 <dialog class="up" aria-labelledby="up-kc"><div class="up-in" data-site="kc" data-tour data-redo="/assets/work/redo/kc-parts.webp"><div class="up-t"><h2 id="up-kc">Kidz Cutz</h2><div class="ba" role="group" aria-label="The Kidz Cutz website" hidden><button type="button" data-ba="was" aria-pressed="false">Before</button><button type="button" data-ba="now" aria-pressed="true">After</button></div><p>Kids’ haircuts in St.&nbsp;Johns, Florida. I&nbsp;designed and built their new website.</p></div><div class="up-p"><span class="frame"><img src="/assets/work/tour/kc-desk-tour.webp" width="1280" height="800" alt="The Kidz Cutz website: its logo and a Book a haircut button" loading="lazy"><video data-src="/assets/work/tour/kc-desk-tour.mp4" width="1280" height="800" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span><span class="frame"><img src="/assets/work/tour/kc-phone-tour.webp" width="390" height="844" alt="The same website on a phone" loading="lazy"><video data-src="/assets/work/tour/kc-phone-tour.mp4" width="390" height="844" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span></div></div>
 
 <p class="up-do"><button class="key line" type="button" data-close><span class="k-in"><span class="k-w"><span data-t="Close">Close</span></span></span></button></p></dialog>
-<dialog class="menu" id="menu" aria-label="Menu" data-phone><div class="menu-in"><p class="menu-top"><a class="menu-mark" href="#top" aria-label="Mediocre Markup: to the top"><svg aria-hidden="true" focusable="false" viewBox="0 -0.5 1150 754"></svg></a><button class="key line nav" type="button" data-shut><span class="k-in"><span class="k-w"><span>Close</span></span></span></button></p><nav class="menu-links" aria-label="This site"><a href="#kc" data-show="kc"><span>Work</span></a><a href="#offer" aria-label="What’s the deal?"><span>What’s the deal<b class="qq" aria-hidden="true">??</b></span></a><a href="/web-design"><span>Services <i class="amp">&amp;</i> pricing</span></a></nav><div class="menu-end"><a class="key" href="mailto:hello@mediocremarkup.com?subject=Start%20mine&amp;body=Hey%20Jack%2C%20start%20mine.%0A%0AMy%20business%3A%20%0AMy%20website%20(if%20I%20have%20one)%3A%20%0A" aria-label="Start mine: email Jack"><span class="k-in"><span class="k-w"><span data-t="Start mine">Start mine</span></span><i class="k-c" aria-hidden="true"></i></span></a><p class="menu-more"><a class="key line nav" href="/support"><span class="k-in"><span class="k-w"><span>Support</span></span></span></a><a class="key line nav" href="/terms"><span class="k-in"><span class="k-w"><span>Terms</span></span></span></a><a class="key line nav" href="/privacy"><span class="k-in"><span class="k-w"><span>Privacy</span></span></span></a></p></div></div></dialog>
+<dialog class="menu" id="menu" aria-label="Menu" data-phone><div class="menu-in"><p class="menu-top"><a class="menu-mark" href="#top" aria-label="Mediocre Markup: to the top"><svg aria-hidden="true" focusable="false" viewBox="0 -0.5 1150 754"></svg></a><button class="key line nav" type="button" data-shut><span class="k-in"><span class="k-w"><span>Close</span></span></span></button></p><nav class="menu-links" aria-label="This site"><a href="#kc" data-show="kc"><span>Work</span></a><a href="#offer" aria-label="What’s the deal?"><span>What’s the deal<b class="qq" aria-hidden="true">??</b></span></a><a href="/web-design"><span>Services <i class="amp">&amp;</i> pricing</span></a></nav><div class="menu-end"><a class="key" href="mailto:hello@mediocremarkup.com?subject=Start%20mine&amp;body=Hey%20Jack%2C%20start%20mine.%0A%0AMy%20business%3A%20%0AMy%20website%20(if%20I%20have%20one)%3A%20%0A" aria-label="Start mine: email Jack" data-event="hire_me_click"><span class="k-in"><span class="k-w"><span data-t="Start mine">Start mine</span></span><i class="k-c" aria-hidden="true"></i></span></a><p class="menu-more"><a class="key line nav" href="/support"><span class="k-in"><span class="k-w"><span>Support</span></span></span></a><a class="key line nav" href="/terms"><span class="k-in"><span class="k-w"><span>Terms</span></span></span></a><a class="key line nav" href="/privacy"><span class="k-in"><span class="k-w"><span>Privacy</span></span></span></a></p></div></div></dialog>
 <div class="nomail" hidden><p class="nm-say" role="status">No email app opened? Write to <b>hello@mediocremarkup.com</b></p><button class="nm-copy" type="button">Copy the address</button><button class="nm-x" type="button" aria-label="Close">×</button></div>
 </body>
 </html>
